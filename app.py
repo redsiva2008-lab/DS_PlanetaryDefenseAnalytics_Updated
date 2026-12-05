@@ -25,13 +25,13 @@ st.set_page_config(
 @st.cache_resource
 def load_models():
 
-    with open("/content/DecisionTreeClassifier.pkl", "rb") as file:
+    with open("DecisionTreeClassifier (1).pkl", "rb") as file:
         classification_model = pickle.load(file)
 
-    with open("/content/DecisionTreeRegressor.pkl", "rb") as file:
+    with open("DecisionTreeRegressor (2).pkl", "rb") as file:
         regression_model = pickle.load(file)
 
-    with open("/content/label_encoders.pkl", "rb") as file:
+    with open("label_encoders (1).pkl", "rb") as file:
         encoder = pickle.load(file)
 
     return classification_model, regression_model, encoder
