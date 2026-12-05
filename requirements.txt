@@ -1,7 +1,5 @@
-scikit-learn: 1.6.1
-imbalanced-learn: 0.14.2
-pickle: 4.0
-xgboost: 3.4.1
-Pandas: 2.2.3
-NumPy: 2.4.6
-Streamlit: 1.68.0
+scikit-learn
+pandas
+numpy
+streamlit
+streamlit-option-menu
